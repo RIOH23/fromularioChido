@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con estilos</title>
+
+    <style>
+        form {
+            background-color: black;
+            width: 30%;
+            height: 400px;
+
+            margin: auto;
+            margin-top: 50px;
+
+            padding: 30px;
+            border: 20px solid rgb(45, 163, 26);
+
+            /* posicionamiento */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .two-columns {
+            display: flex;
+            justify-content: space-between;
+
+        }
+
+        .fields {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        label {
+            margin-top: 10px;
+            text-transform: uppercase;
+            font-weight: 700;
+            color: rgb(89, 222, 255);
+            font-size: 14px;
+        }
+
+        input {
+            background: transparent;
+            border: none;
+            border: 3px solid rgb(45, 163, 26);
+            padding: 10px;
+            color: rgb(89, 222, 255);
+        }
+    </style>
+
+</head>
+<body>
+
+    <form action="">
+
+    <div class="two-columns">
+        <div class="fields">   
+            <label for="nombre">Nombre(s)</label>
+            <input type="text" id="nombre" name="nombre">
+        </div>
+
+        <div class="fields">
+            <label for="apellido">Apellido(s)</label>
+            <input type="text" id="apellido" name="apellido">
+        </div>
+
+    </div>
+    
+    
+    <div class="two-columns">
+        <div class="fields">
+            <label for="telefono">Teléfono: </label>
+            <input type="tel" id="telefono" name="telefono">
+        </div>
+
+        <div class="fields">
+            <label for="correo">Correo: </label>
+            <input type="email" id="correo" name="correo">
+        </div>
+
+    </div>
+    
+    <div class="fields">
+        <label for="comentarios">Comentarios: </label>
+        <textarea id="comentarios" name="comentarios"></textarea>
+    </div>
+
+    </form>
+
+</body>
+</html>
